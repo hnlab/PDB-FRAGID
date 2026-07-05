@@ -6,7 +6,7 @@ download from https://zenodo.org/records/18213106
 or using `zenodo-get`:
 ```bash
 pip install zenodo-get
-zenodo-get 10.5281/zenodo.18213106
+zenodo_get 10.5281/zenodo.18213106
 ```
 
 ## Fragment Types
