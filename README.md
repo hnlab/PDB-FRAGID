@@ -13,5 +13,5 @@ zenodo_get 10.5281/zenodo.18213106
 ![monomers_1line](https://github.com/user-attachments/assets/545660ab-3196-46b7-b167-d92df9422b4c)  
 
 ## Citation
-[Developing a Machine-Learning Interatomic Potential for Non-Covalent Interactions in Proteins](https://arxiv.org/submit/7154354/view)  
+Lejia Zeng, Xintong Zhang, Yuchan Pei, Lifeng Zhao, Lan Hua, Jincai Yang, Niu Huang; Developing a machine-learning interatomic potential for non-covalent interactions in proteins. Digital Discovery 2026; 5 (7): 2952–2967. https://doi.org/10.1039/d6dd00056h
 
